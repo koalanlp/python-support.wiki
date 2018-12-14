@@ -1,3 +1,6 @@
+# 여기에 수록된 사용법(1~3절)은 모두 1.x 버전의 사용법입니다. 최신 버전의 사용법은 [Usage](https://koalanlp.github.io/koalanlp/usage)를 참고하십시오.
+<hr/>
+
 [1. 설치 및 초기화](./1.-설치-및-초기화-(Install-&-Initialize))
 
 [2. 기초 사용법](./2.-기초사용법-(Basic-Usage))
